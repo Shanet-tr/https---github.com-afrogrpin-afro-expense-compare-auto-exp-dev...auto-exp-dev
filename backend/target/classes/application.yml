@@ -1,0 +1,60 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/expense_db
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${EMAIL_USERNAME:${MAIL_USERNAME:testafro5@gmail.com}}
+    password: ${EMAIL_PASSWORD:${MAIL_PASSWORD:igzy rviw aojc abqq}}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+        debug: false
+
+app:
+  jwt:
+    secret: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+    expiration: 86400000        # 24 hours
+    refresh-expiration: 604800000  # 7 days
+    temp-expiration: 300000     # 5 minutes
+  company:
+    currency: INR               # base reporting currency for all conversions
+  frontend:
+    url: http://localhost:5175
+
+otp:
+  expiry-minutes: 5
+  max-attempts: 3
+  resend-cooldown-seconds: 60
+
+aws:
+  region: us-east-1
+  access-key: ${AWS_ACCESS_KEY:your-access-key}
+  secret-key: ${AWS_SECRET_KEY:your-secret-key}
+  s3:
+    bucket: expense-invoices-bucket
+
+cors:
+  allowed-origins: http://localhost:5175

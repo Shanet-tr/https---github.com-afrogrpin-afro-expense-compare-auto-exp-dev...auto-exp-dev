@@ -1,0 +1,1991 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.expense:expense-management >-------------------
+[INFO] Building expense-management 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.0:run (default-cli) > test-compile @ expense-management >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ expense-management ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ expense-management ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ expense-management ---
+[INFO] skip non existing resourceDirectory C:\Users\DELL\expense-management\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ expense-management ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.3.0:run (default-cli) < test-compile @ expense-management <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.0:run (default-cli) @ expense-management ---
+[INFO] Attaching agents: []
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.0)
+
+2026-06-02T18:33:55.265+04:00  INFO 20644 --- [           main] c.expense.ExpenseManagementApplication   : Starting ExpenseManagementApplication using Java 21.0.6 with PID 20644 (C:\Users\DELL\expense-management\backend\target\classes started by DELL in C:\Users\DELL\expense-management\backend)
+2026-06-02T18:33:55.309+04:00  INFO 20644 --- [           main] c.expense.ExpenseManagementApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-06-02T18:33:58.022+04:00  INFO 20644 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-02T18:33:58.323+04:00  INFO 20644 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 252 ms. Found 11 JPA repository interfaces.
+2026-06-02T18:33:59.971+04:00  INFO 20644 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-02T18:34:00.039+04:00  INFO 20644 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-02T18:34:00.080+04:00  INFO 20644 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.24]
+2026-06-02T18:34:00.268+04:00  INFO 20644 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-02T18:34:00.284+04:00  INFO 20644 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4855 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-06-02T18:34:00.678+04:00  INFO 20644 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-02T18:34:00.841+04:00  INFO 20644 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-06-02T18:34:00.927+04:00  INFO 20644 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-02T18:34:01.611+04:00  INFO 20644 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-02T18:34:01.696+04:00  INFO 20644 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-02T18:34:02.181+04:00  INFO 20644 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@68a5aadd
+2026-06-02T18:34:02.216+04:00  INFO 20644 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-02T18:34:02.317+04:00  WARN 20644 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-02T18:34:05.191+04:00  INFO 20644 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-02T18:34:05.603+04:00  INFO 20644 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-02T18:34:06.440+04:00  INFO 20644 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-02T18:34:08.923+04:00  INFO 20644 --- [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-02T18:34:08.960+04:00  WARN 20644 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used for username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider.
+2026-06-02T18:34:09.191+04:00  WARN 20644 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-02T18:34:09.568+04:00  INFO 20644 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2c367518, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3658b0ce, org.springframework.security.web.context.SecurityContextHolderFilter@4dca07d5, org.springframework.security.web.header.HeaderWriterFilter@606b29ba, org.springframework.web.filter.CorsFilter@164f2f7a, org.springframework.security.web.authentication.logout.LogoutFilter@25d44c7, com.expense.security.JwtAuthFilter@3368cf02, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@30c6a810, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6a4430d7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@383e8680, org.springframework.security.web.session.SessionManagementFilter@660c6091, org.springframework.security.web.access.ExceptionTranslationFilter@490cce64, org.springframework.security.web.access.intercept.AuthorizationFilter@26d78474]
+2026-06-02T18:34:09.954+04:00  INFO 20644 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-06-02T18:34:09.992+04:00  INFO 20644 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-06-02T18:34:09.994+04:00  INFO 20644 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7b004765]]
+2026-06-02T18:34:09.995+04:00  INFO 20644 --- [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-06-02T18:34:10.004+04:00  INFO 20644 --- [           main] c.expense.ExpenseManagementApplication   : Started ExpenseManagementApplication in 15.811 seconds (process running for 16.919)
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+Hibernate: 
+    select
+        u1_0.id 
+    from
+        users u1_0 
+    where
+        u1_0.email=? 
+    fetch
+        first ? rows only
+2026-06-02T18:34:11.014+04:00  INFO 20644 --- [nio-8082-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-02T18:34:11.040+04:00  INFO 20644 --- [nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-02T18:34:11.043+04:00  INFO 20644 --- [nio-8082-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.role=?
+Hibernate: 
+    select
+        s1_0.id,
+        s1_0.amount,
+        s1_0.attachment_key,
+        s1_0.attachment_url,
+        s1_0.created_at,
+        s1_0.created_by,
+        s1_0.currency,
+        s1_0.employee_id,
+        s1_0.notes,
+        s1_0.payment_mode,
+        s1_0.review_note,
+        s1_0.reviewed_at,
+        s1_0.reviewed_by,
+        s1_0.settlement_date,
+        s1_0.status,
+        s1_0.transaction_reference,
+        s1_0.type 
+    from
+        settlements s1_0 
+    order by
+        s1_0.created_at desc
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        sum(ap1_0.amount) 
+    from
+        advance_payments ap1_0 
+    where
+        ap1_0.employee_id=? 
+        and ap1_0.type='CREDIT'
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.id=?
+Hibernate: 
+    select
+        sum(e1_0.amount) 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        s1_0.id,
+        s1_0.amount,
+        s1_0.attachment_key,
+        s1_0.attachment_url,
+        s1_0.created_at,
+        s1_0.created_by,
+        s1_0.currency,
+        s1_0.employee_id,
+        s1_0.notes,
+        s1_0.payment_mode,
+        s1_0.review_note,
+        s1_0.reviewed_at,
+        s1_0.reviewed_by,
+        s1_0.settlement_date,
+        s1_0.status,
+        s1_0.transaction_reference,
+        s1_0.type 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+    order by
+        s1_0.created_at desc
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        sum(ap1_0.amount) 
+    from
+        advance_payments ap1_0 
+    where
+        ap1_0.employee_id=? 
+        and ap1_0.type='CREDIT'
+Hibernate: 
+    select
+        sum(e1_0.amount) 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        s1_0.id,
+        s1_0.amount,
+        s1_0.attachment_key,
+        s1_0.attachment_url,
+        s1_0.created_at,
+        s1_0.created_by,
+        s1_0.currency,
+        s1_0.employee_id,
+        s1_0.notes,
+        s1_0.payment_mode,
+        s1_0.review_note,
+        s1_0.reviewed_at,
+        s1_0.reviewed_by,
+        s1_0.settlement_date,
+        s1_0.status,
+        s1_0.transaction_reference,
+        s1_0.type 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+    order by
+        s1_0.created_at desc
+Hibernate: 
+    select
+        sum(ap1_0.amount) 
+    from
+        advance_payments ap1_0 
+    where
+        ap1_0.employee_id=? 
+        and ap1_0.type='CREDIT'
+Hibernate: 
+    select
+        sum(e1_0.amount) 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        s1_0.id,
+        s1_0.amount,
+        s1_0.attachment_key,
+        s1_0.attachment_url,
+        s1_0.created_at,
+        s1_0.created_by,
+        s1_0.currency,
+        s1_0.employee_id,
+        s1_0.notes,
+        s1_0.payment_mode,
+        s1_0.review_note,
+        s1_0.reviewed_at,
+        s1_0.reviewed_by,
+        s1_0.settlement_date,
+        s1_0.status,
+        s1_0.transaction_reference,
+        s1_0.type 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+    order by
+        s1_0.created_at desc
+Hibernate: 
+    select
+        sum(ap1_0.amount) 
+    from
+        advance_payments ap1_0 
+    where
+        ap1_0.employee_id=? 
+        and ap1_0.type='CREDIT'
+Hibernate: 
+    select
+        sum(e1_0.amount) 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        coalesce(sum(s1_0.amount), 0) 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+        and s1_0.type=? 
+        and s1_0.status='APPROVED'
+Hibernate: 
+    select
+        s1_0.id,
+        s1_0.amount,
+        s1_0.attachment_key,
+        s1_0.attachment_url,
+        s1_0.created_at,
+        s1_0.created_by,
+        s1_0.currency,
+        s1_0.employee_id,
+        s1_0.notes,
+        s1_0.payment_mode,
+        s1_0.review_note,
+        s1_0.reviewed_at,
+        s1_0.reviewed_by,
+        s1_0.settlement_date,
+        s1_0.status,
+        s1_0.transaction_reference,
+        s1_0.type 
+    from
+        settlements s1_0 
+    where
+        s1_0.employee_id=? 
+    order by
+        s1_0.created_at desc
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        distinct e1_0.event_name 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.event_name is not null 
+        and e1_0.event_name<>''
+2026-06-02T18:34:40.226+04:00  INFO 20644 --- [nio-8082-exec-2] com.expense.service.CurrencyService      : FX rates refreshed (166 currencies)
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        distinct e1_0.event_name 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.event_name is not null 
+        and e1_0.event_name<>''
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.admin_comment,
+        e1_0.amount,
+        e1_0.attachment_key,
+        e1_0.attachment_url,
+        e1_0.category,
+        e1_0.company_currency,
+        e1_0.converted_amount,
+        e1_0.created_at,
+        e1_0.description,
+        e1_0.employee_id,
+        e2_0.id,
+        e2_0.active,
+        e2_0.advance_balance,
+        e2_0.created_at,
+        e2_0.currency,
+        e2_0.department,
+        e2_0.email,
+        e2_0.employee_code,
+        e2_0.name,
+        e2_0.outstanding_debt,
+        e2_0.password,
+        e2_0.phone,
+        e2_0.profile_picture_key,
+        e2_0.profile_picture_url,
+        e2_0.role,
+        e1_0.employee_response,
+        e1_0.event_name,
+        e1_0.exchange_rate,
+        e1_0.expense_date,
+        e1_0.hold_comment,
+        e1_0.invoice_date,
+        e1_0.invoice_key,
+        e1_0.invoice_number,
+        e1_0.invoice_url,
+        e1_0.original_amount,
+        e1_0.original_currency,
+        e1_0.response_attachment_key,
+        e1_0.reviewed_at,
+        e1_0.reviewed_by,
+        e1_0.status,
+        e1_0.tax_amount,
+        e1_0.title,
+        e1_0.updated_at,
+        e1_0.vendor_name 
+    from
+        expenses e1_0 
+    join
+        users e2_0 
+            on e2_0.id=e1_0.employee_id 
+    where
+        e2_0.id=? 
+    order by
+        e1_0.created_at desc
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        ap1_0.id,
+        ap1_0.admin_id,
+        ap1_0.amount,
+        ap1_0.attachment_key,
+        ap1_0.attachment_url,
+        ap1_0.company_currency,
+        ap1_0.created_at,
+        ap1_0.employee_id,
+        e1_0.id,
+        e1_0.active,
+        e1_0.advance_balance,
+        e1_0.created_at,
+        e1_0.currency,
+        e1_0.department,
+        e1_0.email,
+        e1_0.employee_code,
+        e1_0.name,
+        e1_0.outstanding_debt,
+        e1_0.password,
+        e1_0.phone,
+        e1_0.profile_picture_key,
+        e1_0.profile_picture_url,
+        e1_0.role,
+        ap1_0.employee_amount,
+        ap1_0.employee_currency,
+        ap1_0.exchange_rate,
+        ap1_0.note,
+        ap1_0.payment_mode,
+        ap1_0.received_proof_key,
+        ap1_0.received_proof_url,
+        ap1_0.reference_number,
+        ap1_0.type 
+    from
+        advance_payments ap1_0 
+    join
+        users e1_0 
+            on e1_0.id=ap1_0.employee_id 
+    where
+        e1_0.id=? 
+    order by
+        ap1_0.created_at desc
+Hibernate: 
+    select
+        ar1_0.id,
+        ar1_0.amount,
+        ar1_0.comment,
+        ar1_0.company_currency,
+        ar1_0.converted_amount,
+        ar1_0.created_at,
+        ar1_0.employee_id,
+        ar1_0.exchange_rate,
+        ar1_0.reason,
+        ar1_0.requested_currency,
+        ar1_0.status 
+    from
+        advance_requests ar1_0 
+    where
+        ar1_0.employee_id=? 
+    order by
+        ar1_0.created_at desc
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.admin_comment,
+        e1_0.amount,
+        e1_0.attachment_key,
+        e1_0.attachment_url,
+        e1_0.category,
+        e1_0.company_currency,
+        e1_0.converted_amount,
+        e1_0.created_at,
+        e1_0.description,
+        e1_0.employee_id,
+        e2_0.id,
+        e2_0.active,
+        e2_0.advance_balance,
+        e2_0.created_at,
+        e2_0.currency,
+        e2_0.department,
+        e2_0.email,
+        e2_0.employee_code,
+        e2_0.name,
+        e2_0.outstanding_debt,
+        e2_0.password,
+        e2_0.phone,
+        e2_0.profile_picture_key,
+        e2_0.profile_picture_url,
+        e2_0.role,
+        e1_0.employee_response,
+        e1_0.event_name,
+        e1_0.exchange_rate,
+        e1_0.expense_date,
+        e1_0.hold_comment,
+        e1_0.invoice_date,
+        e1_0.invoice_key,
+        e1_0.invoice_number,
+        e1_0.invoice_url,
+        e1_0.original_amount,
+        e1_0.original_currency,
+        e1_0.response_attachment_key,
+        e1_0.reviewed_at,
+        e1_0.reviewed_by,
+        e1_0.status,
+        e1_0.tax_amount,
+        e1_0.title,
+        e1_0.updated_at,
+        e1_0.vendor_name 
+    from
+        expenses e1_0 
+    join
+        users e2_0 
+            on e2_0.id=e1_0.employee_id 
+    where
+        e2_0.id=? 
+    order by
+        e1_0.created_at desc
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+2026-06-02T18:35:09.965+04:00  INFO 20644 --- [essageBroker-12] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[4 current WS(4)-HttpStream(0)-HttpPoll(0), 5 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(5)-CONNECTED(5)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 24, active threads = 0, queued tasks = 0, completed tasks = 57], outboundChannel[pool size = 6, active threads = 0, queued tasks = 0, completed tasks = 6], sockJsScheduler[pool size = 12, active threads = 1, queued tasks = 5, completed tasks = 21]
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        ov1_0.id,
+        ov1_0.attempts,
+        ov1_0.created_at,
+        ov1_0.expires_at,
+        ov1_0.last_sent_at,
+        ov1_0.otp_hash,
+        ov1_0.purpose,
+        ov1_0.user_id,
+        ov1_0.verified 
+    from
+        user_otp_verification ov1_0 
+    where
+        ov1_0.user_id=? 
+        and ov1_0.purpose=? 
+        and not(ov1_0.verified)
+Hibernate: 
+    insert 
+    into
+        user_otp_verification
+        (attempts, created_at, expires_at, last_sent_at, otp_hash, purpose, user_id, verified) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?) 
+    returning id
+2026-06-02T18:35:24.546+04:00  INFO 20644 --- [nio-8082-exec-2] .s.a.AnnotationAsyncExecutionInterceptor : More than one TaskExecutor bean found within the context, and none is named 'taskExecutor'. Mark one of them as primary or name it 'taskExecutor' (possibly as an alias) in order to use it for async processing: [clientInboundChannelExecutor, clientOutboundChannelExecutor, brokerChannelExecutor]
+Hibernate: 
+    insert 
+    into
+        otp_audit_log
+        (details, email, event, timestamp, user_id) 
+    values
+        (?, ?, ?, ?, ?) 
+    returning id
+2026-06-02T18:35:24.657+04:00  INFO 20644 --- [nio-8082-exec-2] com.expense.service.OtpService           : OTP generated for user shanet.tech94@gmail.com
+2026-06-02T18:35:29.296+04:00  INFO 20644 --- [cTaskExecutor-1] com.expense.service.EmailService         : OTP email sent to shanet.tech94@gmail.com
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        ov1_0.id,
+        ov1_0.attempts,
+        ov1_0.created_at,
+        ov1_0.expires_at,
+        ov1_0.last_sent_at,
+        ov1_0.otp_hash,
+        ov1_0.purpose,
+        ov1_0.user_id,
+        ov1_0.verified 
+    from
+        user_otp_verification ov1_0 
+    where
+        ov1_0.user_id=? 
+        and ov1_0.purpose=? 
+        and not(ov1_0.verified) 
+    order by
+        ov1_0.created_at desc 
+    fetch
+        first ? rows only
+Hibernate: 
+    insert 
+    into
+        otp_audit_log
+        (details, email, event, timestamp, user_id) 
+    values
+        (?, ?, ?, ?, ?) 
+    returning id
+2026-06-02T18:35:48.173+04:00  INFO 20644 --- [nio-8082-exec-7] com.expense.service.OtpService           : OTP verified for user shanet.tech94@gmail.com
+Hibernate: 
+    update
+        user_otp_verification 
+    set
+        attempts=?,
+        expires_at=?,
+        last_sent_at=?,
+        otp_hash=?,
+        purpose=?,
+        user_id=?,
+        verified=? 
+    where
+        id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.admin_comment,
+        e1_0.amount,
+        e1_0.attachment_key,
+        e1_0.attachment_url,
+        e1_0.category,
+        e1_0.company_currency,
+        e1_0.converted_amount,
+        e1_0.created_at,
+        e1_0.description,
+        e1_0.employee_id,
+        e2_0.id,
+        e2_0.active,
+        e2_0.advance_balance,
+        e2_0.created_at,
+        e2_0.currency,
+        e2_0.department,
+        e2_0.email,
+        e2_0.employee_code,
+        e2_0.name,
+        e2_0.outstanding_debt,
+        e2_0.password,
+        e2_0.phone,
+        e2_0.profile_picture_key,
+        e2_0.profile_picture_url,
+        e2_0.role,
+        e1_0.employee_response,
+        e1_0.event_name,
+        e1_0.exchange_rate,
+        e1_0.expense_date,
+        e1_0.hold_comment,
+        e1_0.invoice_date,
+        e1_0.invoice_key,
+        e1_0.invoice_number,
+        e1_0.invoice_url,
+        e1_0.original_amount,
+        e1_0.original_currency,
+        e1_0.response_attachment_key,
+        e1_0.reviewed_at,
+        e1_0.reviewed_by,
+        e1_0.status,
+        e1_0.tax_amount,
+        e1_0.title,
+        e1_0.updated_at,
+        e1_0.vendor_name 
+    from
+        expenses e1_0 
+    join
+        users e2_0 
+            on e2_0.id=e1_0.employee_id 
+    where
+        e2_0.id=? 
+    order by
+        e1_0.created_at desc
+Hibernate: 
+    select
+        sum(e1_0.amount) 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.status='APPROVED'
+Hibernate: 
+    select
+        sum(e1_0.amount) 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.status='PENDING'
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        distinct e1_0.event_name 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.event_name is not null 
+        and e1_0.event_name<>''
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.admin_comment,
+        e1_0.amount,
+        e1_0.attachment_key,
+        e1_0.attachment_url,
+        e1_0.category,
+        e1_0.company_currency,
+        e1_0.converted_amount,
+        e1_0.created_at,
+        e1_0.description,
+        e1_0.employee_id,
+        e2_0.id,
+        e2_0.active,
+        e2_0.advance_balance,
+        e2_0.created_at,
+        e2_0.currency,
+        e2_0.department,
+        e2_0.email,
+        e2_0.employee_code,
+        e2_0.name,
+        e2_0.outstanding_debt,
+        e2_0.password,
+        e2_0.phone,
+        e2_0.profile_picture_key,
+        e2_0.profile_picture_url,
+        e2_0.role,
+        e1_0.employee_response,
+        e1_0.event_name,
+        e1_0.exchange_rate,
+        e1_0.expense_date,
+        e1_0.hold_comment,
+        e1_0.invoice_date,
+        e1_0.invoice_key,
+        e1_0.invoice_number,
+        e1_0.invoice_url,
+        e1_0.original_amount,
+        e1_0.original_currency,
+        e1_0.response_attachment_key,
+        e1_0.reviewed_at,
+        e1_0.reviewed_by,
+        e1_0.status,
+        e1_0.tax_amount,
+        e1_0.title,
+        e1_0.updated_at,
+        e1_0.vendor_name 
+    from
+        expenses e1_0 
+    join
+        users e2_0 
+            on e2_0.id=e1_0.employee_id 
+    where
+        e2_0.id=? 
+    order by
+        e1_0.created_at desc
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        distinct e1_0.event_name 
+    from
+        expenses e1_0 
+    where
+        e1_0.employee_id=? 
+        and e1_0.event_name is not null 
+        and e1_0.event_name<>''
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        cs1_0.id,
+        cs1_0.base_currency,
+        cs1_0.updated_at 
+    from
+        company_settings cs1_0 
+    where
+        cs1_0.id=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?
+Hibernate: 
+    select
+        ar1_0.id,
+        ar1_0.amount,
+        ar1_0.comment,
+        ar1_0.company_currency,
+        ar1_0.converted_amount,
+        ar1_0.created_at,
+        ar1_0.employee_id,
+        ar1_0.exchange_rate,
+        ar1_0.reason,
+        ar1_0.requested_currency,
+        ar1_0.status 
+    from
+        advance_requests ar1_0 
+    where
+        ar1_0.employee_id=? 
+    order by
+        ar1_0.created_at desc
+Hibernate: 
+    select
+        ap1_0.id,
+        ap1_0.admin_id,
+        ap1_0.amount,
+        ap1_0.attachment_key,
+        ap1_0.attachment_url,
+        ap1_0.company_currency,
+        ap1_0.created_at,
+        ap1_0.employee_id,
+        e1_0.id,
+        e1_0.active,
+        e1_0.advance_balance,
+        e1_0.created_at,
+        e1_0.currency,
+        e1_0.department,
+        e1_0.email,
+        e1_0.employee_code,
+        e1_0.name,
+        e1_0.outstanding_debt,
+        e1_0.password,
+        e1_0.phone,
+        e1_0.profile_picture_key,
+        e1_0.profile_picture_url,
+        e1_0.role,
+        ap1_0.employee_amount,
+        ap1_0.employee_currency,
+        ap1_0.exchange_rate,
+        ap1_0.note,
+        ap1_0.payment_mode,
+        ap1_0.received_proof_key,
+        ap1_0.received_proof_url,
+        ap1_0.reference_number,
+        ap1_0.type 
+    from
+        advance_payments ap1_0 
+    join
+        users e1_0 
+            on e1_0.id=ap1_0.employee_id 
+    where
+        e1_0.id=? 
+    order by
+        ap1_0.created_at desc
+Hibernate: 
+    select
+        e1_0.id,
+        e1_0.admin_comment,
+        e1_0.amount,
+        e1_0.attachment_key,
+        e1_0.attachment_url,
+        e1_0.category,
+        e1_0.company_currency,
+        e1_0.converted_amount,
+        e1_0.created_at,
+        e1_0.description,
+        e1_0.employee_id,
+        e2_0.id,
+        e2_0.active,
+        e2_0.advance_balance,
+        e2_0.created_at,
+        e2_0.currency,
+        e2_0.department,
+        e2_0.email,
+        e2_0.employee_code,
+        e2_0.name,
+        e2_0.outstanding_debt,
+        e2_0.password,
+        e2_0.phone,
+        e2_0.profile_picture_key,
+        e2_0.profile_picture_url,
+        e2_0.role,
+        e1_0.employee_response,
+        e1_0.event_name,
+        e1_0.exchange_rate,
+        e1_0.expense_date,
+        e1_0.hold_comment,
+        e1_0.invoice_date,
+        e1_0.invoice_key,
+        e1_0.invoice_number,
+        e1_0.invoice_url,
+        e1_0.original_amount,
+        e1_0.original_currency,
+        e1_0.response_attachment_key,
+        e1_0.reviewed_at,
+        e1_0.reviewed_by,
+        e1_0.status,
+        e1_0.tax_amount,
+        e1_0.title,
+        e1_0.updated_at,
+        e1_0.vendor_name 
+    from
+        expenses e1_0 
+    join
+        users e2_0 
+            on e2_0.id=e1_0.employee_id 
+    where
+        e2_0.id=? 
+    order by
+        e1_0.created_at desc
+Hibernate: 
+    select
+        u1_0.id,
+        u1_0.active,
+        u1_0.advance_balance,
+        u1_0.created_at,
+        u1_0.currency,
+        u1_0.department,
+        u1_0.email,
+        u1_0.employee_code,
+        u1_0.name,
+        u1_0.outstanding_debt,
+        u1_0.password,
+        u1_0.phone,
+        u1_0.profile_picture_key,
+        u1_0.profile_picture_url,
+        u1_0.role 
+    from
+        users u1_0 
+    where
+        u1_0.email=?

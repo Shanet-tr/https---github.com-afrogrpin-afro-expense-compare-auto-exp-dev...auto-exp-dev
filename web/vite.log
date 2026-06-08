@@ -1,0 +1,1847 @@
+Forced re-optimization of dependencies
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m682[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.8.19:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.30.128.1:[1m5175[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.31.32.1:[1m5175[22m/[39m
+[2m3:55:44 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/Documents.tsx, /src/pages/admin/AdminEvents.tsx, /src/pages/admin/AdminDocuments.tsx, /src/pages/employee/EmployeeHome.tsx, /src/pages/employee/MyExpenses.tsx, /src/pages/admin/AdminDepartments.tsx, /src/pages/admin/AdminExpenses.tsx, /src/pages/admin/AdminEmployees.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/NewExpense.tsx, /src/pages/admin/AdminAdvance.tsx, /src/pages/employee/Profile.tsx, /src/pages/admin/AdminHome.tsx, /src/pages/admin/AdminReports.tsx[22m
+[2m3:56:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m3:56:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m3:56:19 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m3:56:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m3:56:46 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m3:57:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/EmployeeDashboard.tsx, /src/index.css[22m
+[2m3:57:30 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m4:25:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m4:27:15 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m4:27:15 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m4:27:20 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712040605[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:21 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712041760[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:25 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712045924[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712048174[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:30 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712050948[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712054001[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:36 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712056016[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712060017[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:41 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712061042[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712066012[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712066076[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:51 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712071108[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712072006[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:56 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712076132[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:27:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712078009[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:01 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712081157[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:06 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712086170[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:06 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712084866[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:11 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712091221[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712092024[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:16 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712096252[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712098024[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:21 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712101298[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:26 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712106312[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712109478[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:31 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712111349[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:36 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712116366[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:41 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712121394[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712126425[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:51 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712131438[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:28:56 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712136463[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:01 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712141473[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:06 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712146493[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:11 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712151505[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:16 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712156525[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:21 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712161557[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:26 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712166576[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:31 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712171600[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:36 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712176639[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:41 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712181683[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712186796[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:51 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712191832[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:29:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712196863[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712202204[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712207224[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712212247[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:17 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712217276[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712222292[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:27 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712227310[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712232334[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712237362[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712242392[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712247413[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712252434[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:30:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712257464[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712262487[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712267513[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712272542[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:17 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712277568[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712282600[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:27 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712287633[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712292658[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712297688[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712302716[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712307747[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712312771[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:31:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712317799[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712322831[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712327860[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:11 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712331067[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712332893[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712337976[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712338537[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712343414[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712344113[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712348443[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:31 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712350122[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712353474[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712357576[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:38 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712358504[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:43 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712363536[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:43 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712363691[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:48 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712368562[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:53 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712373585[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:32:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712378612[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:03 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712383631[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712388649[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712393667[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712398689[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712403701[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712408716[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712413738[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712414633[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:38 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712418754[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712420008[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:43 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712423776[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712426015[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:48 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712428790[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712432018[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:53 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712433814[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712438006[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:33:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712438830[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:03 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712443853[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712444012[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712448879[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712450002[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712453901[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:16 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712456008[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712458923[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712462010[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712463945[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712468004[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712468968[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712473990[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712474006[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712479008[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712480001[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712484019[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712486024[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712489041[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712492014[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712494069[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712498014[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:34:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712499084[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712504015[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712504108[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712509123[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712510012[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712514137[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:16 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712516171[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712519151[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712522010[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712524184[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712528015[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712529197[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712534013[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:35:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779712534211[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:49:18 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/Documents.tsx, /src/pages/admin/AdminEvents.tsx, /src/pages/admin/AdminDocuments.tsx, /src/pages/employee/EmployeeHome.tsx, /src/pages/employee/MyExpenses.tsx, /src/pages/admin/AdminDepartments.tsx, /src/pages/admin/AdminExpenses.tsx, /src/pages/admin/AdminEmployees.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/NewExpense.tsx, /src/pages/admin/AdminAdvance.tsx, /src/pages/employee/Profile.tsx, /src/pages/admin/AdminHome.tsx, /src/pages/admin/AdminReports.tsx[22m
+[2m4:49:27 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m4:49:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m4:49:43 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m4:49:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m4:50:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m4:50:26 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/EmployeeDashboard.tsx, /src/index.css[22m
+[2m4:50:33 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m4:50:44 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m4:50:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m4:51:06 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m4:52:07 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m4:52:07 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m4:52:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713532547[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:17 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713537575[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713542601[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:27 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713547652[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713552743[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713548586[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713557761[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713562802[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713567831[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713572891[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:52:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713577924[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713582973[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713588035[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713593083[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713598268[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713603311[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713608335[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713613358[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:38 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713618396[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:43 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713623427[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:48 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713628454[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:53 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713633479[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:53:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713638501[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:03 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713643525[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713648552[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713653575[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713658619[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713663644[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713668673[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713673729[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713679008[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713684186[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713689223[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713694253[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:54:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713699330[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713704390[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713709764[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713714817[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713719853[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713724876[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713729915[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:35 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779713734990[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m4:55:46 PM[22m [31m[1m[vite][22m[39m [31mws proxy socket error:[39m
+Error: write ECONNABORTED
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:1025:11)
+    at Socket._write (node:net:1037:8)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at Socket.ondata (node:internal/streams/readable:1012:24)
+    at Socket.emit (node:events:509:28)
+    at addChunk (node:internal/streams/readable:563:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:514:3)
+    at Readable.push (node:internal/streams/readable:394:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[2m5:03:21 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/861/w005jkt1/eventsource[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:03:21 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:04:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714269320[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:04:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714278950[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:09:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/context/AuthContext.tsx, /src/index.css[22m
+[2m5:09:02 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/context/AuthContext.tsx[22m Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m5:09:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/EmployeeHome.tsx, /src/App.tsx, /src/pages/employee/EmployeeDashboard.tsx, /src/pages/admin/AdminDashboard.tsx, /src/components/Layout.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/Profile.tsx[22m
+[2m5:09:28 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.tsx, /src/index.css[22m
+[2m5:09:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Layout.tsx, /src/index.css[22m
+[2m5:09:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m5:09:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m5:09:56 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m5:10:31 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:10:31 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:10:36 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714636607[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:10:41 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714641628[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:10:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714646679[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:10:51 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714651697[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:10:55 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714646112[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:10:56 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714656738[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:01 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714661770[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:06 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714666799[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:11 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714671833[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:16 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714676933[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:21 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714681960[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:27 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714687065[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714692227[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714697295[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714702336[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714707414[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714712449[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:11:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714717512[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714722537[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714727560[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714732580[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:17 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714737598[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714737954[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/expenses/6/review[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714742622[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714742991[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:27 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714747675[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714749006[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714752708[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:35 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714755011[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714757788[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714762831[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:45 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714765003[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714767855[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:51 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714771121[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714772891[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714777174[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714777922[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:12:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/admin/expenses/6/review[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714782189[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714782939[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714787214[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714787964[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714799276[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714804308[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714809323[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:30 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714814356[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714819379[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714824395[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714829421[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714834453[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:13:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714839481[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714844525[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714849542[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714854556[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714859576[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714864593[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714869617[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714874630[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714879652[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714884671[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714889697[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714894716[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:14:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714899778[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714904802[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714909820[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714914852[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714919876[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714924900[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714929916[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714934939[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714939957[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714944971[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714949987[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:15:55 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714955002[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714960027[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714965038[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714970056[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:15 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714975070[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:20 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714980084[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:25 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714985094[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:30 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714990109[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:35 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779714995121[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715000131[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:45 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715005146[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:50 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715010157[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:16:55 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715015174[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:17:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715020186[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:17:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715025201[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:17:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715030217[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:17:15 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715035241[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:17:20 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715040265[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:17:25 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715045285[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:26:05 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminAdvance.tsx, /src/index.css[22m
+[2m5:28:07 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:28:07 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:28:12 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715692069[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:17 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715697132[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715702165[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:27 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715707195[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:32 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715712225[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:37 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715717262[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715722328[39m
+AggregateError [ETIMEDOUT]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715729098[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:53 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715733774[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:28:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715734922[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715739991[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715745288[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:07 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715750357[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:15 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715755507[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:20 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715760573[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:25 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715765612[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:30 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715770733[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:35 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715775767[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715780801[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:45 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715785838[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:51 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715790945[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:29:56 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715796185[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:01 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715801336[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:06 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715806593[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:11 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715811634[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:16 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715816687[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:21 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715821749[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:26 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715826793[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:31 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715831826[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:36 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715836865[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715841908[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:42 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:47 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715847059[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:52 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715852506[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:30:57 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715857875[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:02 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715862911[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715868060[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715873113[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715878153[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715883311[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715888439[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715893572[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:38 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715898633[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:43 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715903760[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:48 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715908938[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715914030[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:31:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715919060[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715924108[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715929147[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715934189[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715939216[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715944250[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715949281[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715954309[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715959366[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715964393[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715969420[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715974448[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:32:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715979472[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715984535[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715989581[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715994603[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779715999633[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716004664[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716009696[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:31 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716014729[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716019793[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716024899[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716029928[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:33:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716034954[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:34:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716040002[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:34:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716045073[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:34:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716050125[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:42:43 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m5:42:48 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716568286[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:42:53 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716573328[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:42:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716578350[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:03 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716583745[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716588902[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716593956[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716598984[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716604039[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716609194[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716614274[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716619306[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716624344[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716629476[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:54 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716634529[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:43:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716639559[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716644622[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716649695[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716654727[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716659766[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716664920[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716669967[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:35 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716675008[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716680033[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:45 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716685060[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:50 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716690090[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:44:55 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716695114[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716700140[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716705180[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:06 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/auth/login[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716710297[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:15 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716715332[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:22 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716722523[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716728131[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:28 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/LoginPage.tsx, /src/index.css[22m
+[2m5:45:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716733173[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:38 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716738200[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:43 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716743223[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:48 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716748238[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:53 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716753259[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:45:58 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716758290[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:03 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716763318[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:08 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716768347[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:13 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716773377[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:18 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716778414[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:23 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716783519[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:28 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716788607[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:33 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779716793643[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m5:46:40 PM[22m [31m[1m[vite][22m[39m [31mws proxy socket error:[39m
+Error: write ECONNABORTED
+    at afterWriteDispatched (node:internal/stream_base_commons:159:15)
+    at writeGeneric (node:internal/stream_base_commons:150:3)
+    at Socket._writeGeneric (node:net:1025:11)
+    at Socket._write (node:net:1037:8)
+    at writeOrBuffer (node:internal/streams/writable:570:12)
+    at _write (node:internal/streams/writable:499:10)
+    at Writable.write (node:internal/streams/writable:508:10)
+    at Socket.ondata (node:internal/streams/readable:1012:24)
+    at Socket.emit (node:events:509:28)
+    at addChunk (node:internal/streams/readable:563:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:514:3)
+    at Readable.push (node:internal/streams/readable:394:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23)
+[2m7:02:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/context/AuthContext.tsx, /src/index.css[22m
+[2m7:02:45 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/context/AuthContext.tsx[22m Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m7:02:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/EmployeeHome.tsx, /src/App.tsx, /src/pages/employee/EmployeeDashboard.tsx, /src/pages/admin/AdminDashboard.tsx, /src/components/Layout.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/Profile.tsx, /src/pages/manager/ManagerDashboard.tsx[22m
+[2m7:02:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/context/AuthContext.tsx, /src/index.css[22m
+[2m7:02:53 PM[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/src/context/AuthContext.tsx[22m Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m7:02:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/EmployeeHome.tsx, /src/App.tsx, /src/pages/employee/EmployeeDashboard.tsx, /src/pages/admin/AdminDashboard.tsx, /src/components/Layout.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/Profile.tsx, /src/pages/manager/ManagerDashboard.tsx[22m
+[2m7:03:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/Documents.tsx, /src/pages/admin/AdminEvents.tsx, /src/pages/admin/AdminDocuments.tsx, /src/pages/employee/EmployeeHome.tsx, /src/pages/employee/MyExpenses.tsx, /src/pages/admin/AdminDepartments.tsx, /src/pages/admin/AdminExpenses.tsx, /src/pages/admin/AdminEmployees.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/NewExpense.tsx, /src/pages/admin/AdminAdvance.tsx, /src/pages/employee/Profile.tsx, /src/pages/admin/AdminHome.tsx, /src/pages/admin/AdminReports.tsx[22m
+[2m7:03:26 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/Documents.tsx, /src/pages/admin/AdminEvents.tsx, /src/pages/admin/AdminDocuments.tsx, /src/pages/employee/EmployeeHome.tsx, /src/pages/employee/MyExpenses.tsx, /src/pages/admin/AdminDepartments.tsx, /src/pages/admin/AdminExpenses.tsx, /src/pages/admin/AdminEmployees.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/NewExpense.tsx, /src/pages/admin/AdminAdvance.tsx, /src/pages/employee/Profile.tsx, /src/pages/admin/AdminHome.tsx, /src/pages/admin/AdminReports.tsx[22m
+[2m7:03:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/Documents.tsx, /src/pages/admin/AdminEvents.tsx, /src/pages/admin/AdminDocuments.tsx, /src/pages/employee/EmployeeHome.tsx, /src/pages/employee/MyExpenses.tsx, /src/pages/admin/AdminDepartments.tsx, /src/pages/admin/AdminExpenses.tsx, /src/pages/admin/AdminEmployees.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/NewExpense.tsx, /src/pages/admin/AdminAdvance.tsx, /src/pages/employee/Profile.tsx, /src/pages/admin/AdminHome.tsx, /src/pages/admin/AdminReports.tsx[22m
+[2m7:03:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/Profile.tsx, /src/index.css[22m
+[2m7:03:51 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/Profile.tsx, /src/index.css[22m
+[2m7:04:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/Profile.tsx, /src/index.css[22m
+[2m7:05:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/Profile.tsx, /src/index.css[22m
+[2m7:05:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m7:06:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m7:06:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m7:06:45 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminEmployees.tsx, /src/index.css[22m
+[2m7:06:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminEmployees.tsx, /src/index.css[22m
+[2m7:06:59 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminEmployees.tsx, /src/index.css[22m
+[2m7:07:47 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminEmployees.tsx, /src/index.css[22m
+[2m7:08:25 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminEmployees.tsx, /src/index.css[22m
+[2m7:08:35 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminEmployees.tsx, /src/index.css[22m
+[2m7:08:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminReports.tsx, /src/index.css[22m
+[2m7:09:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/admin/AdminReports.tsx, /src/index.css[22m
+[2m7:09:26 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:10:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:11:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:11:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:11:34 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:11:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:12:01 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/NewExpense.tsx, /src/index.css[22m
+[2m7:13:54 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m7:13:54 PM[22m [31m[1m[vite][22m[39m [31mws proxy error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m7:13:59 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722039565[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:04 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722044611[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:09 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722049640[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:14 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722054676[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:19 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722059697[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:24 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722064729[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:29 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722069754[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:34 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722074798[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:39 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722079844[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:44 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722084887[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:46 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722085425[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:49 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722089939[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:14:55 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722094986[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:00 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722100064[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:05 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722105080[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:10 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722110106[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:15 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722115127[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:20 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722120154[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:25 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722125170[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:30 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722130192[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:35 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722135215[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:40 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722140241[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:45 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722145256[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:15:50 PM[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /ws/info?t=1779722150269[39m
+AggregateError [ECONNREFUSED]: 
+    at internalConnectMultiple (node:net:1193:18)
+    at afterConnectMultiple (node:net:1783:7)
+[2m7:52:02 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m7:52:07 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/employee/CashInHand.tsx, /src/pages/employee/Documents.tsx, /src/pages/admin/AdminEvents.tsx, /src/pages/admin/AdminDocuments.tsx, /src/pages/employee/EmployeeHome.tsx, /src/pages/employee/MyExpenses.tsx, /src/pages/admin/AdminDepartments.tsx, /src/pages/admin/AdminExpenses.tsx, /src/pages/admin/AdminEmployees.tsx, /src/pages/LoginPage.tsx, /src/pages/RegisterPage.tsx, /src/pages/employee/NewExpense.tsx, /src/pages/admin/AdminAdvance.tsx, /src/pages/employee/Profile.tsx, /src/pages/admin/AdminHome.tsx, /src/pages/admin/AdminReports.tsx[22m
+[2m7:55:42 PM[22m [31m[1m[vite][22m[39m [31mws proxy socket error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m7:57:42 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/employee/CashInHand.tsx, /src/index.css[22m
+[2m8:06:03 PM[22m [31m[1m[vite][22m[39m [31mws proxy socket error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m8:13:07 PM[22m [31m[1m[vite][22m[39m [31mws proxy socket error:[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+^C
